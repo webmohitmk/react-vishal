@@ -1,0 +1,28 @@
+React props (properties) - used to share data from one component to another. 
+(parent) --- (child)..
+
+
+parent.jsx -- let a = 10, name = "vishal"
+child import --- parent 
+
+child.jsx -- props
+
+attributes html -- props
+
+
+login and register render 
+if true = login page 
+false = register page
+
+
+/// List and keys in react 
+
+//1. List - a list in react is when you display multiple items by looping overing an array.
+(usually map method)
+
+const colors = ['red', "green", "yellow"]
+
+//2. Keys - keys are the unique identifier given to each item in a list inreact. 
+-- react can track which item is changes, added , or removed. 
+
+

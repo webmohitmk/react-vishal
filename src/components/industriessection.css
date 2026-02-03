@@ -1,0 +1,108 @@
+/* Google Font (same clean modern feel) */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+.industries-section {
+  font-family: "Poppins", sans-serif;
+  /* background: linear-gradient(180deg, #fff6f4 0%, #fff 60%, #f7f6ff 100%); */
+}
+
+/* Left side */
+.industries-small-title {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  /* color: #ff3f8a; */
+  text-transform: uppercase;
+}
+
+.industries-heading {
+  font-size: 42px;
+  font-weight: 700;
+  /* color: #0b1440; */
+  line-height: 1.15;
+}
+
+.industries-desc {
+  font-size: 15px;
+  font-weight: 400;
+  /* color: #6c738e; */
+  max-width: 360px;
+}
+
+/* Card styles (like screenshot) */
+.industry-card {
+  border-radius: 20px;
+  padding: 26px 14px;
+  text-align: center;
+  transition: 0.25s ease;
+  cursor: pointer;
+  min-height: 150px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.industry-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.08);
+}
+
+.industry-icon {
+  font-size: 30px;
+  color: #111827;
+  margin-bottom: 12px;
+}
+
+.industry-title {
+  font-size: 14px;
+  font-weight: 500;
+  color: #0b1440;
+  line-height: 1.2;
+}
+
+/* Backgrounds (same pastel blocks) */
+.bg1 {
+  background: #7be9ea;
+}
+.bg2 {
+  background: #f7ed8e;
+}
+.bg3 {
+  background: #93ffd7;
+}
+.bg4 {
+  background: #ffc18b;
+}
+
+.bg5 {
+  background: #cfff80;
+}
+.bg6 {
+  background: #ff9ec0;
+}
+.bg7 {
+  background: #eaa4ff;
+}
+.bg8 {
+  background: #9effae;
+}
+
+.bg9 {
+  background: #6fefff;
+}
+.bg10 {
+  background: #7db6ff;
+}
+.bg11 {
+  background: #ffecc2;
+}
+.bg12 {
+  background: #92f7ea;
+}
+
+/* Responsive heading */
+@media (max-width: 992px) {
+  .industries-heading {
+    font-size: 34px;
+  }
+}
